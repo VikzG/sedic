@@ -26,11 +26,11 @@ export const projects: Project[] = [
     description: `Véritable hub économique intégrant bureaux, services et hôtellerie
 de standard international.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/TOUR_1_xutzaj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/TOUR_1_xutzaj.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/TOUR_1_xutzaj.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/TOUR_2_k0utej.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/TOUR_3_rsssuo.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/TOUR_1_xutzaj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/TOUR_2_k0utej.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/TOUR_3_rsssuo.webp",
     ],
     url: "https://www.rem-cg.com/fr-fr",
   },
@@ -42,11 +42,11 @@ de standard international.`,
 conférences, sommets et rencontres internationales.
 Il intègre également un hôtel 5 étoiles.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408248/CIC_1_qprxoc.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/CIC_1_qprxoc.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408248/CIC_1_qprxoc.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408246/CIC_2_dadawz.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408245/CIC_3_xm1xp1.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/CIC_1_qprxoc.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/CIC_2_dadawz.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/CIC_3_xm1xp1.webp",
     ],
     url: "http://www.cick-grandhotelkintele.com",
   },
@@ -58,11 +58,11 @@ shopping à Brazzaville en réunissant enseignes locales et
 internationales telles que
 le supermarché Franprix.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408249/BRAZZA_1_hlk5xj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/BRAZZA_1_hlk5xj.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408249/BRAZZA_1_hlk5xj.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408248/BRAZZA_2_uih9vj.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408248/BRAZZA_3_yj5kd6.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/BRAZZA_1_hlk5xj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/BRAZZA_2_uih9vj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/BRAZZA_3_yj5kd6.webp",
     ],
     url: "https://brazza-mall.com",
   },
@@ -72,11 +72,11 @@ le supermarché Franprix.`,
     description: `Vatel Brazzaville est une école dédiée au métier de l'hôtellerie. Cette
 école fait partie du groupe international Vatel.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/VATEL_1_noejww.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/VATEL_1_noejww.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/VATEL_1_noejww.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408242/VATEL_2_trgdpt.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408242/VATEL_3_r8pvnj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/VATEL_1_noejww.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/VATEL_2_trgdpt.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/VATEL_3_r8pvnj.webp",
     ],
     url: "https://www.vatel.cg",
   },
@@ -88,11 +88,11 @@ adaptés aux besoins urbains actuels. Conçus selon des standards
 contemporains, ils contribuent à améliorer le cadre de vie et à structurer
 le développement de nouveaux quartiers.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/PRM_1_qwiuhh.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/PRM_1_qwiuhh.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/PRM_1_qwiuhh.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/PRM_2_qyhzgf.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/PRM_3_g9xsyl.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/PRM_1_qwiuhh.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/PRM_2_qyhzgf.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/PRM_3_g9xsyl.webp",
     ],
     url: "https://icazi.com",
   },
@@ -103,11 +103,11 @@ le développement de nouveaux quartiers.`,
 modernité et qualité. Ce projet s’inscrit dans la dynamique d’expansion
 d’une offre résidentielle durable et qualitative à Brazzaville.`,
     cover:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/RLF_1_g4cpsy.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/RLF_1_g4cpsy.webp",
     images: [
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/RLF_1_g4cpsy.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408244/RLF_2_tooip4.webp",
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780408243/RLF_3_hraenh.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/RLF_1_g4cpsy.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/RLF_2_tooip4.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/RLF_3_hraenh.webp",
     ],
     url: "https://icazi.com",
   },

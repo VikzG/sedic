@@ -53,14 +53,14 @@ export default function Hero() {
               muted
               loop
               playsInline
-              poster="https://res.cloudinary.com/dynpasxkm/video/upload/q_auto:good,so_0/v1779976784/SEDIC_ANIM_BG_DSK_rfbcoh.jpg"
+              poster="https://res.cloudinary.com/uqepozpm/video/upload/q_auto:good,so_0/SEDIC_ANIM_BG_DSK_rfbcoh.jpg"
               className="absolute top-0 right-0 h-full w-auto min-w-full object-cover"
               style={{
                 objectPosition: "30% center",
               }}
             >
               <source
-                src="https://res.cloudinary.com/dynpasxkm/video/upload/q_auto:eco/v1779976784/SEDIC_ANIM_BG_DSK_rfbcoh.mp4"
+                src="https://res.cloudinary.com/uqepozpm/video/upload/q_auto:eco/SEDIC_ANIM_BG_DSK_rfbcoh.mp4"
                 type="video/mp4"
               />
             </video>
@@ -214,7 +214,7 @@ export default function Hero() {
             className="absolute top-0 right-0 h-full w-auto min-w-full object-cover"
           >
             <source
-              src="https://res.cloudinary.com/dynpasxkm/video/upload/q_auto:good/v1779976784/SEDIC_ANIM_BG_DSK_rfbcoh.mp4"
+              src="https://res.cloudinary.com/uqepozpm/video/upload/q_auto:good/SEDIC_ANIM_BG_DSK_rfbcoh.mp4"
               type="video/mp4"
             />
           </video>

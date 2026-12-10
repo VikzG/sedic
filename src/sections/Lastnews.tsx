@@ -20,9 +20,9 @@ Notre mission s'articule autour de trois ambitions fortes : valoriser le patrimo
 Bénédicte Myriam DENGUET-ATTICKY
 Directrice Générale`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_1_mwxzle.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_1_mwxzle.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_1_mwxzle.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_1_mwxzle.webp",
   },
   {
     id: 2,
@@ -32,9 +32,9 @@ Directrice Générale`,
 
 Les travaux ont été achevés à 100% et réceptionnés le 15 avril. L'ouverture au public est prévue dans les prochains mois.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_2_bkklpl.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_2_bkklpl.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_2_bkklpl.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_2_bkklpl.webp",
   },
   {
     id: 3,
@@ -44,9 +44,9 @@ Les travaux ont été achevés à 100% et réceptionnés le 15 avril. L'ouvertur
 
 La signature officielle de ce partenariat est intervenue le 25 février 2025, dans les locaux de la SEDIC, lors d'une cérémonie réunissant les deux dirigeants.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_3_m1sjt9.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_3_m1sjt9.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_3_m1sjt9.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_3_m1sjt9.webp",
   },
   {
     id: 4,
@@ -58,9 +58,9 @@ Le Conseil d'administration des Tours Jumelles s'est tenu le 23 décembre dernie
 
 Cette session stratégique a porté sur deux points majeurs : la clôture de l'exercice 2024 des Tours Jumelles et l'adoption du budget 2026 des Tours Jumelles.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_4_i3gqrw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_4_i3gqrw.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405971/news_4_i3gqrw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_4_i3gqrw.webp",
   },
   {
     id: 5,
@@ -68,9 +68,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
     title: "Conseil d'Administration du 29 août 2025",
     description: `Le Conseil d'Administration de la SEDIC s'est réuni en session ordinaire le 29 août 2025, dans le cadre de ses activités de pilotage stratégique et de supervision de la performance des entités sous sa responsabilité.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_5_o7elm7.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_5_o7elm7.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_5_o7elm7.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_5_o7elm7.webp",
   },
   {
     id: 6,
@@ -79,9 +79,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
       "Signature d'un contrat de franchise entre la SEDIC et le groupe Doubletree",
     description: `Dans le cadre de sa stratégie de valorisation et de dynamisation du patrimoine hôtelier national, la SEDIC a procédé à la signature d'un important contrat de franchise avec le groupe international HILTON.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_6_pyrtis.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_6_pyrtis.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_6_pyrtis.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_6_pyrtis.webp",
   },
   {
     id: 7,
@@ -90,9 +90,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
       "Participation de la SEDIC à la Rencontre des Entrepreneurs Francophones",
     description: `La SEDIC a pris part, du 26 au 28 juin 2025 à Brazzaville, à la cinquième édition de la Rencontre des Entrepreneurs Francophones (REF).`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_7_xxzwat.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_7_xxzwat.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_7_xxzwat.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_7_xxzwat.webp",
   },
   {
     id: 8,
@@ -100,9 +100,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
     title: "La SEDIC accueille 2 membres du Gouvernement en visite de terrain",
     description: `Le 15 mai 2025, Monsieur Christian Yoka, Ministre des Finances, accompagné de Madame Lydie Pongault, Ministre de l'Industrie culturelle, a effectué une visite conjointe sur trois sites emblématiques.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_8_kvbfaw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_8_kvbfaw.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_8_kvbfaw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_8_kvbfaw.webp",
   },
   {
     id: 9,
@@ -111,9 +111,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
       "Visite des membres de la Commission Économique et Financière de l'Assemblée Nationale",
     description: `Une délégation de la Commission Économique et Financière de l'Assemblée Nationale a effectué une visite de travail au siège de la société.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_9_zynpbw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_9_zynpbw.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_9_zynpbw.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_9_zynpbw.webp",
   },
   {
     id: 10,
@@ -122,9 +122,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
       "La participation de la SEDIC à la réunion des dirigeants du Groupe Hilton à Dubaï",
     description: `Une délégation conduite par Mme Bénédicte Myriam DENGUET-ATTICKY a séjourné au Maroc afin de rencontrer des partenaires techniques et financiers.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_10_ospsgj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_10_ospsgj.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405972/news_10_ospsgj.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_10_ospsgj.webp",
   },
   {
     id: 11,
@@ -133,9 +133,9 @@ Cette session stratégique a porté sur deux points majeurs : la clôture de l'e
       "Ouverture du Hilton Brazzaville Les Tours Jumelles Hotel & Residences",
     description: `Hilton a annoncé l'ouverture très attendue du Hilton Brazzaville Les Tours Jumelles Hotel & Residences, fruit d'un partenariat scellé en 2024 entre Hilton et la SEDIC.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405973/news_11_hgdokr.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_11_hgdokr.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780405973/news_11_hgdokr.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/news_11_hgdokr.webp",
   },
     {
     id: 12,
@@ -154,9 +154,9 @@ La SEDIC adresse ses sincères remerciements à la Banque Africaine de Développ
 
 Cette distinction constitue une source de fierté pour l'ensemble des collaborateurs de la SEDIC et un encouragement à poursuivre avec ambition sa mission au service du développement.`,
     photo:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780652901/bad_img_lh24me.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/bad_img_lh24me.webp",
     thumb:
-      "https://res.cloudinary.com/dynpasxkm/image/upload/f_auto/v1780652901/bad_img_lh24me.webp",
+      "https://res.cloudinary.com/uqepozpm/image/upload/f_auto/bad_img_lh24me.webp",
   },
 ];
 

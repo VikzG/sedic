@@ -225,6 +225,7 @@ export default function ContactForm() {
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         {
+          categorie: selectedCategory?.label ?? "Autre demande",
           objet: freeText.objet,
           nom: freeText.nom,
           email: freeText.email,
